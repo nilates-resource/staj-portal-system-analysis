@@ -1,0 +1,355 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Bağlam Diyagramı" id="0">
+    <mxGraphModel dx="1097" dy="1929" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-1" edge="1" parent="1" source="student" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;curved=0;" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="student" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#647887;strokeColor=#2f3b45;fontColor=#ffffff;fontStyle=1;strokeWidth=3;align=center;" value="Stajyer" vertex="1">
+          <mxGeometry height="110" width="135" x="20" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-59" edge="1" parent="1" source="advisor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;curved=0;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="50" />
+              <mxPoint x="660" y="376" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="advisor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#647887;strokeColor=#2f3b45;fontColor=#ffffff;fontStyle=1;strokeWidth=3;" value="Staj Sorumlusu" vertex="1">
+          <mxGeometry height="60" width="110" x="620" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="university" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#647887;strokeColor=#2f3b45;fontColor=#ffffff;fontStyle=1;strokeWidth=3;" value="Danışman&amp;nbsp;&lt;div&gt;Akademisyen&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="115" x="40" y="548" as="geometry" />
+        </mxCell>
+        <mxCell id="WCMTJKRRa-K9WNkqSq-B-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#eeeeee;strokeColor=#36393d;exitX=1;exitY=0.84;exitDx=0;exitDy=0;exitPerimeter=0;curved=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="460" />
+            </Array>
+            <mxPoint x="470" y="460" as="sourcePoint" />
+            <mxPoint x="620" y="558" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-22" edge="1" parent="1" source="portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" target="university">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="470" />
+              <mxPoint x="360" y="480" />
+              <mxPoint x="98" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-35" edge="1" parent="1" source="portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.78;exitY=0.007;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;exitPerimeter=0;" target="advisor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="449" y="20" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-83" edge="1" parent="1" source="portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.935;exitY=0.029;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitPerimeter=0;" target="advisor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="471" y="345" />
+              <mxPoint x="470" y="345" />
+              <mxPoint x="470" y="50" />
+              <mxPoint x="590" y="50" />
+              <mxPoint x="590" y="35" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-10" edge="1" parent="1" source="portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="student">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="345" />
+              <mxPoint x="360" y="213" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="portal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#0057e7;strokeColor=#003399;fontColor=#ffffff;fontStyle=1;strokeWidth=3;" value="Staj-Portal" vertex="1">
+          <mxGeometry height="125" width="140" x="340" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="student" style="endArrow=block;html=1;rounded=0;strokeColor=#6F0000;edgeStyle=orthogonalEdgeStyle;fontSize=11;exitX=0.558;exitY=1.014;exitDx=0;exitDy=0;exitPerimeter=0;fillColor=#a20025;curved=0;" value="&lt;span style=&quot;background-color: rgb(0, 0, 0);&quot;&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;QR Kod Okutma&lt;/font&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.0417" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="95" y="410" />
+            </Array>
+            <mxPoint x="97.5" y="250" as="sourcePoint" />
+            <mxPoint x="340" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="student" style="endArrow=block;html=1;rounded=0;strokeColor=#6F0000;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#a20025;exitX=0.436;exitY=1.006;exitDx=0;exitDy=0;exitPerimeter=0;fontColor=#FFFFFF;labelBackgroundColor=#000000;curved=0;" value="&lt;span style=&quot;&quot;&gt;Günlük Faaliyet Girişi&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.106" y="3" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="79" y="440" />
+            </Array>
+            <mxPoint x="80" y="250" as="sourcePoint" />
+            <mxPoint x="340" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="student" style="endArrow=block;html=1;rounded=0;strokeColor=#6F0000;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#a20025;exitX=0.666;exitY=1.017;exitDx=0;exitDy=0;exitPerimeter=0;curved=0;" value="&lt;span style=&quot;background-color: rgb(0, 0, 0);&quot;&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;Kişisel Bilgi Girişi&lt;/font&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.2132" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="110" y="240" />
+              <mxPoint x="110" y="240" />
+              <mxPoint x="110" y="390" />
+            </Array>
+            <mxPoint x="111.28000000000006" y="240" as="sourcePoint" />
+            <mxPoint x="340" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="portal" style="endArrow=block;html=1;rounded=0;strokeColor=#36393d;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#eeeeee;exitX=0.5;exitY=-0.014;exitDx=0;exitDy=0;exitPerimeter=0;labelBackgroundColor=default;curved=0;" value="Resmi Staj Dosyası">
+          <mxGeometry relative="1" x="0.5654" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="410" y="140" />
+            </Array>
+            <mxPoint x="410" y="340" as="sourcePoint" />
+            <mxPoint x="155" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="portal" style="endArrow=block;html=1;rounded=0;strokeColor=#36393d;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#eeeeee;exitX=0.43;exitY=0.004;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;curved=0;" target="student" value="Veri Girişi Hatırlatma">
+          <mxGeometry relative="1" x="0.4384" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="400" y="344" />
+              <mxPoint x="400" y="344" />
+              <mxPoint x="400" y="160" />
+              <mxPoint x="230" y="160" />
+              <mxPoint x="230" y="158" />
+            </Array>
+            <mxPoint x="385" y="340" as="sourcePoint" />
+            <mxPoint x="180" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;strokeColor=#36393d;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#eeeeee;entryX=0.995;entryY=0.457;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;" target="student" value="Kritik Devamsızlık Bildirimi">
+          <mxGeometry relative="1" x="0.438" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="390" y="180" />
+            </Array>
+            <mxPoint x="390" y="346" as="sourcePoint" />
+            <mxPoint x="180" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="portal" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#eeeeee;strokeColor=#36393d;entryX=0.293;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.008;exitY=0.904;exitDx=0;exitDy=0;exitPerimeter=0;curved=0;" value="Başarı Raporu">
+          <mxGeometry relative="1" x="-0.0638" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="60" y="458" />
+            </Array>
+            <mxPoint x="340" y="458" as="sourcePoint" />
+            <mxPoint x="59.55499999999998" y="240.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="portal" style="endArrow=block;html=1;rounded=0;strokeColor=#36393d;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#eeeeee;exitX=0.71;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;curved=0;" value="Kritik Devamsızlık Bildirimi">
+          <mxGeometry relative="1" x="0.4544" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="439" y="605" />
+            </Array>
+            <mxPoint x="440" y="480" as="sourcePoint" />
+            <mxPoint x="155" y="605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="portal" style="endArrow=block;html=1;rounded=0;strokeColor=#36393d;edgeStyle=orthogonalEdgeStyle;fontSize=11;fillColor=#eeeeee;exitX=0.785;exitY=1.011;exitDx=0;exitDy=0;exitPerimeter=0;curved=0;" value="Görsel Grafikle Analiz Görüntüleme">
+          <mxGeometry relative="1" x="0.4711" y="2" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="450" y="620" />
+            </Array>
+            <mxPoint x="450.03999999999996" y="472.51" as="sourcePoint" />
+            <mxPoint x="154.99999999999994" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WCMTJKRRa-K9WNkqSq-B-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#647887;strokeColor=#2f3b45;fontColor=#ffffff;fontStyle=1;strokeWidth=3;" value="" vertex="1">
+          <mxGeometry height="82" width="140" x="590" y="559" as="geometry" />
+        </mxCell>
+        <mxCell id="WCMTJKRRa-K9WNkqSq-B-19" parent="1" style="text;whiteSpace=wrap;html=1;align=center;fontColor=#FFFFFF;" value="&lt;b&gt;Bildirim Sistemi&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="95" x="612.5" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="WCMTJKRRa-K9WNkqSq-B-26" parent="1" style="text;whiteSpace=wrap;html=1;fontColor=#000000;labelBackgroundColor=default;labelBorderColor=none;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;font&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;Bildirim Tetikleyici&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="500" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-1" edge="1" parent="1" source="university" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;strokeColor=#660000;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="155" y="570" />
+              <mxPoint x="410" y="570" />
+            </Array>
+            <mxPoint x="170" y="578" as="sourcePoint" />
+            <mxPoint x="420" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-3" parent="1" style="text;labelBackgroundColor=#000000;fontColor=#FFFFFF;textShadow=0;labelBorderColor=none;" value="Kişisel Bilgi Girişi" vertex="1">
+          <mxGeometry height="40" width="140" x="155" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.609;entryY=0.993;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="590" />
+            </Array>
+            <mxPoint x="155" y="590" as="sourcePoint" />
+            <mxPoint x="425.81999999999994" y="472.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-8" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=#000000;fontColor=#FFFFFF;textShadow=0;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;Devamsızlık Sınırı Belirleme&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="250" y="559" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;curved=0;entryX=0.429;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="559" />
+            </Array>
+            <mxPoint x="155" y="559.0000000000002" as="sourcePoint" />
+            <mxPoint x="395" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#000000;fontColor=#FFFFFF;" value="KVKK Onayı" vertex="1">
+          <mxGeometry height="30" width="90" x="180" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-23" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#FFFFFF;" value="Aktif Hesap Oluşturma" vertex="1">
+          <mxGeometry height="30" width="120" x="140" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-33" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.167;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;" target="advisor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="438" />
+            </Array>
+            <mxPoint x="437.5" y="345" as="sourcePoint" />
+            <mxPoint x="612.5" y="0.01999999999998181" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=default;fontSize=11;" value="Onay Bekleyen Faaliyet Raporu" vertex="1">
+          <mxGeometry height="30" width="120" x="470" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=default;fontSize=11;" value="Veri Onayı Hatırlatma" vertex="1">
+          <mxGeometry height="30" width="150" x="450" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=#000000;fontSize=11;fontColor=#FFFFFF;" value="Revizyon Talebi" vertex="1">
+          <mxGeometry height="30" width="100" x="512.5" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-64" edge="1" parent="1" source="advisor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1.003;entryY=0.419;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=#000000;fontSize=11;fontColor=#FFFFFF;" value="KVKK Onayı" vertex="1">
+          <mxGeometry height="30" width="90" x="540" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=default;" value="," vertex="1">
+          <mxGeometry height="30" width="190" x="430" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-70" edge="1" parent="1" source="advisor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1.003;entryY=0.544;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;fontSize=11;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="50" />
+              <mxPoint x="690" y="413" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-72" edge="1" parent="1" source="advisor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.997;entryY=0.664;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=light-dark(#000000,#000000);fontSize=11;fontColor=#FFFFFF;" value="Kişisel Bilgi Girişi" vertex="1">
+          <mxGeometry height="30" width="110" x="490" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-77" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=light-dark(#000000,#000000);fontColor=#FFFFFF;" value="Onay Süreci" vertex="1">
+          <mxGeometry height="30" width="100" x="590" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-79" edge="1" parent="1" source="WCMTJKRRa-K9WNkqSq-B-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.929;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-80" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=default;" value="Veri Girişi/Onayı Hatırlatma" vertex="1">
+          <mxGeometry height="30" width="105" x="477.5" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-81" edge="1" parent="1" source="advisor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1.004;entryY=0.12;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-82" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=#000000;fontSize=11;fontColor=#FFFFFF;" value="Değerlendirme Puanı" vertex="1">
+          <mxGeometry height="30" width="120" x="520" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-84" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBackgroundColor=default;" value="Aktif Hesap Oluşturma&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="170" x="460" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-87" edge="1" parent="1" source="portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;curved=0;entryX=0.653;entryY=0.033;entryDx=0;entryDy=0;entryPerimeter=0;" target="university">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="500" />
+              <mxPoint x="115" y="500" />
+            </Array>
+            <mxPoint x="116" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-88" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#FFFFFF;" value="Değerlendirme Puanı Görüntüleme" vertex="1">
+          <mxGeometry height="30" width="180" x="180" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-90" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.812;entryY=0.022;entryDx=0;entryDy=0;entryPerimeter=0;" target="university">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="470" />
+              <mxPoint x="380" y="520" />
+              <mxPoint x="133" y="520" />
+            </Array>
+            <mxPoint x="380" y="470" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-92" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#FFFFFF;" value="Resmi Staj Dosyası" vertex="1">
+          <mxGeometry height="30" width="180" x="140" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-94" edge="1" parent="1" source="university" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.978;exitY=0.087;exitDx=0;exitDy=0;entryX=0.357;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;strokeColor=#660000;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="155" y="555" />
+              <mxPoint x="155" y="540" />
+              <mxPoint x="390" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MM-80CW5jD2TJsjXaI_J-95" parent="1" style="text;whiteSpace=wrap;html=1;labelBackgroundColor=#000000;fontColor=#FFFFFF;textShadow=0;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;Staj Defteri Onayı&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="86" x="260" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#000000;fontColor=#FFFFFF;" value="Revizyon Veri Girişi" vertex="1">
+          <mxGeometry height="30" width="100" x="120" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.12;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="240" />
+              <mxPoint x="140" y="360" />
+            </Array>
+            <mxPoint x="140" y="240" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#000000;fontColor=#FFFFFF;" value="KVKK Onayı" vertex="1">
+          <mxGeometry height="30" width="100" x="200" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-8" edge="1" parent="1" source="portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.995;entryY=0.591;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;" target="student">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#FFFFFF;" value="Aktif Hesap Oluşturma" vertex="1">
+          <mxGeometry height="30" width="150" x="195" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#FFFFFF;" value="Revizyon Bildirimi" vertex="1">
+          <mxGeometry height="30" width="150" x="190" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.066;entryY=0.042;entryDx=0;entryDy=0;entryPerimeter=0;curved=0;" target="portal">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="153" y="330" />
+              <mxPoint x="349" y="330" />
+            </Array>
+            <mxPoint x="153.15000000000012" y="229.99703703703696" as="sourcePoint" />
+            <mxPoint x="350" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="InNwZUsdk3gmfKA6OZeb-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;labelBackgroundColor=#000000;fontColor=#FFFFFF;" value="Taslak Olarak Kaydetme" vertex="1">
+          <mxGeometry height="30" width="140" x="190" y="315" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

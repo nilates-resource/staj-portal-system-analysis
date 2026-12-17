@@ -1,0 +1,82 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="1.1 Karar Ağacı - Örnek Stil" id="sisteme-giris-agaci-v2">
+    <mxGraphModel dx="1226" dy="736" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="900" background="#ffffff" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=#3A5431;fillColor=#6d8764;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;fontColor=#ffffff;" value="Süreç 1.1 Sisteme Giriş Yapma İşleminin&#xa;Mantık Modellemesiyle Gösterimi&#xa;(Karar Ağacı)" vertex="1">
+          <mxGeometry height="70" width="760" x="470" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="Kişisel Bilgi&#xa;Girişi" vertex="1">
+          <mxGeometry height="80" width="170" x="80" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="Bilgiler eksiksiz&#xa;ve uygun" vertex="1">
+          <mxGeometry height="80" width="190" x="340" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="Bilgiler eksik /&#xa;hatalı" vertex="1">
+          <mxGeometry height="80" width="190" x="340" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;fontColor=#ffffff;align=center;verticalAlign=middle;" value="Giriş hatası&#xa;bildirimi göster" vertex="1">
+          <mxGeometry height="80" width="240" x="640" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="D1 Stajyer&#xa;kaydı var" vertex="1">
+          <mxGeometry height="80" width="200" x="640" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="D1 Stajyer&#xa;kaydı yok" vertex="1">
+          <mxGeometry height="80" width="200" x="640" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;fontColor=#ffffff;align=center;verticalAlign=middle;" value="Kayıt bulunamadı&#xa;bildirimi göster" vertex="1">
+          <mxGeometry height="80" width="260" x="960" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;fontColor=#ffffff;align=center;verticalAlign=middle;" value="KVKK onayı&#xa;var" vertex="1">
+          <mxGeometry height="80" width="180" x="960" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="KVKK onayı&#xa;yok" vertex="1">
+          <mxGeometry height="80" width="180" x="960" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="KVKK onayı iste&#xa;giriş tamamlanamaz" vertex="1">
+          <mxGeometry height="80" width="260" x="1260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;" value="Hesap durumu&#xa;Aktif" vertex="1">
+          <mxGeometry height="80" width="180" x="1260" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6d8764;strokeColor=#3A5431;fontSize=14;fontStyle=1;fontColor=#ffffff;align=center;verticalAlign=middle;" value="Kullanıcı bilgisini oluştur&#xa;ve 1.2 Kimlik Doğrulama&#xa;sürecine gönder" vertex="1">
+          <mxGeometry height="90" width="250" x="1600" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="n2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="n3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="a1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="n4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="n5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="a2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="n6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="n7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="a3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="n8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="n8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#3A5431;fillColor=#6d8764;" target="a5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

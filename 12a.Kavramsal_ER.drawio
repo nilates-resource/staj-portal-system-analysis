@@ -1,0 +1,327 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram id="staj-portal-er" name="Kavramsal ER">
+    <mxGraphModel dx="2589" dy="1031" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-22" edge="1" parent="1" source="stajyer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontColor=#CC0000;" target="rapor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="295" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-24" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Sahiptir" vertex="1">
+          <mxGeometry relative="1" x="-0.7131" y="1" as="geometry">
+            <mxPoint x="10" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-25" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="0.466" y="1" as="geometry">
+            <mxPoint y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-30" edge="1" parent="1" source="stajyer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERmandOne;endFill=0;fontColor=#CC0000;" target="gunluk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-31" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Doldurur" vertex="1">
+          <mxGeometry relative="1" x="-0.7104" y="-4" as="geometry">
+            <mxPoint x="-22" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-32" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="0.4522" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-39" edge="1" parent="1" source="stajyer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;fontColor=#CC0000;" target="yoklama">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-40" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Görüntüler" vertex="1">
+          <mxGeometry relative="1" x="-0.6041" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-41" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="0.5947" y="-2" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stajyer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Stajyer" vertex="1">
+          <mxGeometry height="55" width="130" x="60" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-11" edge="1" parent="1" source="basvuru" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmandOne;endFill=0;fontColor=#CC0000;" target="sorumlu">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="127" />
+              <mxPoint x="660" y="193" />
+              <mxPoint x="800" y="193" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-12" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Oluşturur" vertex="1">
+          <mxGeometry relative="1" x="-0.5423" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-13" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="0.6305" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-15" edge="1" parent="1" source="basvuru" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERmandOne;endFill=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontColor=#CC0000;" target="danisman">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="639" />
+              <mxPoint x="180" y="639" />
+            </Array>
+            <mxPoint x="180" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-16" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Oluşturur" vertex="1">
+          <mxGeometry relative="1" x="-0.7368" as="geometry">
+            <mxPoint y="-48" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-17" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="0.3385" y="1" as="geometry">
+            <mxPoint x="-161" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="basvuru" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Hesap&amp;nbsp;" vertex="1">
+          <mxGeometry height="55" width="145" x="340" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-64" edge="1" parent="1" source="sorumlu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;fontColor=#CC0000;" target="bEwLezqxhU7fHOt4tdAs-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-65" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-64" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Yapar" vertex="1">
+          <mxGeometry relative="1" x="-0.7448" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-66" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-64" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Kaydedilir" vertex="1">
+          <mxGeometry relative="1" x="0.6572" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sorumlu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Staj Sorumlusu" vertex="1">
+          <mxGeometry height="55" width="150" x="815" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-26" edge="1" parent="1" source="danisman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;fontColor=#CC0000;" target="rapor">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-27" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Sahiptir" vertex="1">
+          <mxGeometry relative="1" x="-0.6272" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-28" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="0.6328" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-33" edge="1" parent="1" source="danisman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;fontColor=#CC0000;" target="gunluk">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-34" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Görüntüler" vertex="1">
+          <mxGeometry relative="1" x="-0.8177" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-35" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="İletir" vertex="1">
+          <mxGeometry relative="1" x="0.8494" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-44" edge="1" parent="1" source="danisman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;fontColor=#CC0000;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-120" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-45" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Görüntüler" vertex="1">
+          <mxGeometry relative="1" x="-0.4768" y="-1" as="geometry">
+            <mxPoint x="17" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-46" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="İletilir" vertex="1">
+          <mxGeometry relative="1" x="0.6218" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-57" edge="1" parent="1" source="danisman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;fontColor=#CC0000;" target="bildirim">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="85" y="700" />
+              <mxPoint x="768" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-58" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="İletilir" vertex="1">
+          <mxGeometry relative="1" x="0.6972" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-59" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Alır" vertex="1">
+          <mxGeometry relative="1" x="-0.5939" y="-5" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7J38W5zSk7Dh41NWZ_P_-1" edge="1" parent="1" source="danisman" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;" target="bEwLezqxhU7fHOt4tdAs-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="85" y="540" />
+              <mxPoint x="1057" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7J38W5zSk7Dh41NWZ_P_-2" connectable="0" parent="7J38W5zSk7Dh41NWZ_P_-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Görüntüler" vertex="1">
+          <mxGeometry relative="1" x="-0.7919" y="-5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7J38W5zSk7Dh41NWZ_P_-3" connectable="0" parent="7J38W5zSk7Dh41NWZ_P_-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="İletilir" vertex="1">
+          <mxGeometry relative="1" x="0.4803" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="danisman" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Danışman Akademisyen" vertex="1">
+          <mxGeometry height="65" width="150" x="10" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="yoklama" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Devamsızlık Bilgisi" vertex="1">
+          <mxGeometry height="55" width="145" x="-160" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-19" edge="1" parent="1" source="qr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERmandOne;endFill=0;fontColor=#CC0000;" target="stajyer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-20" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Okutur" vertex="1">
+          <mxGeometry relative="1" x="0.7285" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-21" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="-0.6291" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="QR Kod" vertex="1">
+          <mxGeometry height="50" width="110" x="70" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="gunluk" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Günlük Defter" vertex="1">
+          <mxGeometry height="55" width="140" x="510" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="rapor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Rapor" vertex="1">
+          <mxGeometry height="55" width="130" x="230" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-50" edge="1" parent="1" source="bildirim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.85;entryY=1.047;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;fontColor=#CC0000;" target="sorumlu">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="943" y="648" />
+            </Array>
+            <mxPoint x="940" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-51" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Alır" vertex="1">
+          <mxGeometry relative="1" x="0.5618" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-52" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="İletilir" vertex="1">
+          <mxGeometry relative="1" x="-0.7947" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-60" edge="1" parent="1" source="bildirim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERzeroToMany;startFill=0;exitX=0.664;exitY=1.014;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=ERmandOne;endFill=0;fontColor=#CC0000;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="743" />
+              <mxPoint x="-260" y="743" />
+              <mxPoint x="-260" y="230" />
+            </Array>
+            <mxPoint x="790" y="700" as="sourcePoint" />
+            <mxPoint x="60" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-61" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Alır" vertex="1">
+          <mxGeometry relative="1" x="0.858" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-62" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="İletir" vertex="1">
+          <mxGeometry relative="1" x="-0.5024" y="3" as="geometry">
+            <mxPoint x="308" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bildirim" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Bildirim" vertex="1">
+          <mxGeometry height="55" width="135" x="700" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-6" edge="1" parent="1" source="basvuru" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.444;entryY=0.056;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=ERmandOne;startFill=0;endArrow=ERmandOne;endFill=0;fontColor=#CC0000;" target="stajyer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-8" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Oluşturur" vertex="1">
+          <mxGeometry relative="1" x="-0.4405" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-10" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Aittir" vertex="1">
+          <mxGeometry relative="1" x="0.7455" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-36" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=ERmandOne;endFill=0;startArrow=ERzeroToMany;startFill=0;fontColor=#CC0000;" target="sorumlu">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="330" />
+              <mxPoint x="890" y="235" />
+            </Array>
+            <mxPoint x="650" y="330" as="sourcePoint" />
+            <mxPoint x="1070" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-37" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Görüntüler" vertex="1">
+          <mxGeometry relative="1" x="-0.8177" y="-1" as="geometry">
+            <mxPoint x="18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-38" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="İletir" vertex="1">
+          <mxGeometry relative="1" x="0.8494" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-47" edge="1" parent="1" source="sorumlu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.113;entryY=0.073;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;fontColor=#CC0000;" target="yoklama">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="30" />
+              <mxPoint x="-144" y="30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-48" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="Görüntüler" vertex="1">
+          <mxGeometry relative="1" x="-0.8891" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-49" connectable="0" parent="bEwLezqxhU7fHOt4tdAs-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#CC0000;" value="İletilir" vertex="1">
+          <mxGeometry relative="1" x="0.7072" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEwLezqxhU7fHOt4tdAs-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#6C8EBF;strokeWidth=2;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;shadow=1;fontColor=#CC0000;" value="Değerlendirme" vertex="1">
+          <mxGeometry height="55" width="135" x="990" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="7J38W5zSk7Dh41NWZ_P_-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;rotation=0;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="50" width="129.66" x="990.11" y="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

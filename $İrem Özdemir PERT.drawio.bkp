@@ -1,0 +1,133 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Sayfa-1" id="LK9nVdiL2RJv2i3AeTGp">
+    <mxGraphModel dx="1042" dy="722" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-1" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="BAŞLANGIÇ" vertex="1">
+          <mxGeometry height="94" width="94" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-2" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.1: İş Paketleri&#xa;(5.33 Gün)" vertex="1">
+          <mxGeometry height="78" width="173" x="164" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-3" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.1.1: Ana İş Listesi&#xa;(2.00 Gün)" vertex="1">
+          <mxGeometry height="78" width="199" x="410" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-4" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.1.2: Backlog&#xa;(2.00 Gün)" vertex="1">
+          <mxGeometry height="78" width="162" x="681" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-5" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.2: Takvim/Kritik Yol&#xa;(9.33 Gün)" vertex="1">
+          <mxGeometry height="78" width="215" x="925" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-6" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.2.1: Gantt Oluşturma&#xa;(8.33 Gün)" vertex="1">
+          <mxGeometry height="78" width="227" x="1221" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-7" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.2.2: Görev Girişi&#xa;(1.17 Gün)" vertex="1">
+          <mxGeometry height="78" width="192" x="1529" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-8" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.3: Gereksinim Analizi&#xa;(13.50 Gün)" vertex="1">
+          <mxGeometry height="78" width="226" x="1802" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-9" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.3.1: Sistem İhtiyaçları&#xa;(9.33 Gün)" vertex="1">
+          <mxGeometry height="78" width="232" x="2108" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-10" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.3.2: Senaryolar&#xa;(1.17 Gün)" vertex="1">
+          <mxGeometry height="78" width="183" x="2421" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-11" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.3.3: Donanım/Yazılım&#xa;(2.00 Gün)" vertex="1">
+          <mxGeometry height="78" width="229" x="2677" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-12" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.4: Risk Analizi&#xa;(1.17 Gün)" vertex="1">
+          <mxGeometry height="78" width="174" x="2987" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-13" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.5: İş Kırılımı (WBS)&#xa;(1.17 Gün)" vertex="1">
+          <mxGeometry height="78" width="208" x="3242" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-14" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.5.1: Hiyerarşik Yapı&#xa;(1.17 Gün)" vertex="1">
+          <mxGeometry height="78" width="213" x="3530" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-15" parent="1" style="whiteSpace=wrap;strokeWidth=3;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="2.6: PERT Analizi&#xa;(18.67 Gün)" vertex="1">
+          <mxGeometry height="78" width="180" x="3833" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-16" parent="1" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;fillColor=#a20025;strokeColor=#6F0000;fontColor=#ffffff;" value="BİTİŞ" vertex="1">
+          <mxGeometry height="50" width="50" x="4064" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-17" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-1" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-18" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-2" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-3" value="2.0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-19" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-3" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-4" value="2.0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-20" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-4" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-5" value="9.33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-21" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-5" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-6" value="8.33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-22" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-6" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-7" value="1.17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-23" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-7" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-8" value="13.5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-24" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-8" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-9" value="9.33">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-25" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-9" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-10" value="1.17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-26" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-10" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-11" value="2.0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-27" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-11" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-12" value="1.17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-28" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-12" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-13" value="1.17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-29" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-13" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-14" value="1.17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-30" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-14" style="curved=1;startArrow=none;endArrow=block;strokeWidth=3;strokeColor=#ff0000;strokeWidth=4;fillColor=none;;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-15" value="18.67">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rAzDX1UEVtAVBlGUrnGI-31" edge="1" parent="1" source="rAzDX1UEVtAVBlGUrnGI-15" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=-0.01;entryY=0.5;rounded=0;" target="rAzDX1UEVtAVBlGUrnGI-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
